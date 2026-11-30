@@ -241,6 +241,15 @@ footer{border-top:1px solid var(--line); padding:48px 0 60px; color:var(--faint)
 }
 </style>
 <noscript><style>.rv{opacity:1!important;transform:none!important}</style></noscript>
+<style id="fold-support">
+/* Foldables: narrow cover screens (Galaxy Z Fold ~280px), square inner screens, and dual-screen/hinge devices */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+img,video,canvas,svg,iframe,table,pre{max-width:100%}
+pre{overflow-x:auto}
+@media (max-width:340px){html{font-size:clamp(13px,4.6vw,16px)}body{overflow-x:hidden;overflow-wrap:anywhere}}
+@media (horizontal-viewport-segments:2){body{max-width:env(viewport-segment-width 0 0,100vw)}}
+@media (vertical-viewport-segments:2){body{padding-bottom:env(viewport-segment-height 0 1,0px)}}
+</style>
 </head>
 <body>
 
