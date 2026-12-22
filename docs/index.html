@@ -75,7 +75,7 @@ h2{font-size:clamp(26px,4vw,40px); line-height:1.1; letter-spacing:-.032em; marg
 .eyebrow::before{content:""; width:18px; height:1px; background:var(--accent); opacity:.6}
 
 /* ── hero ──────────────────────────────────────────────────── */
-.hero{padding:96px 0 40px; text-align:center}
+.hero{padding-top:96px; padding-bottom:40px; text-align:center}
 .pill{display:inline-flex; align-items:center; gap:9px; border:1px solid var(--line);
   background:var(--panel); border-radius:999px; padding:6px 14px 6px 8px; font-size:12.5px;
   color:var(--mute); margin-bottom:30px}
@@ -154,6 +154,10 @@ kbd{font:600 12.5px/1 ui-monospace,SFMono-Regular,Menlo,monospace; color:var(--i
   .rv{opacity:1; transform:none} .dot{animation:none}
   .bloom.in,.bloom.in::after{animation:none}
 }
+
+/* Glows and wide children must never widen the page. */
+main{overflow-x:clip}
+.split>*,.bento>*{min-width:0}
 
 /* ── sections ──────────────────────────────────────────────── */
 section{padding:110px 0}
@@ -237,7 +241,9 @@ footer{border-top:1px solid var(--line); padding:48px 0 60px; color:var(--faint)
   .split{grid-template-columns:1fr; gap:36px}
   .bar nav{display:none}
   section{padding:76px 0}
-  .hero{padding:60px 0 20px}
+  .hero{padding-top:60px; padding-bottom:20px}
+  th,td{padding:14px 12px}
+  td:first-child{width:auto}
 }
 </style>
 <noscript><style>.rv{opacity:1!important;transform:none!important}</style></noscript>
